@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá, eu sou o André 👋
 
-<!--
-**Andremss-dev/Andremss-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Iniciando minha jornada na programação  
+📚 Atualmente estudando **Python** e **lógica de programação**  
+🚀 Buscando evoluir e construir projetos cada vez melhores
 
-Here are some ideas to get you started:
+Criei este GitHub para registrar minha evolução na área de tecnologia, compartilhar projetos e aprender na prática.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 O que estou aprendendo
+- Python
+- Lógica de programação
+- Conceitos básicos de desenvolvimento
+
+---
+
+## 📂 Projetos
+🎲 **Simulador de dado em Python**  
+Meu primeiro projeto simples para praticar lógica e programação.
+
+(Em breve mais projetos...)
+
+---
+
+## 🎯 Objetivo
+Construir experiência na área de tecnologia e evoluir como desenvolvedor, aprendendo novas ferramentas e criando soluções cada vez mais completas.
+
+---
+
+## 📫 Contato
+📧 Andre.M.Saldanha.dev@gmail.com
